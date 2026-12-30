@@ -6,19 +6,27 @@
 	<dict>
 		<key>Headers/TraceAnalysis.h</key>
 		<data>
-		olZMr5E8FylfbXhizmauGbnCDN4=
+		kB2FZV1ZWIZLOUXtc+Vz/I+RU4s=
 		</data>
 		<key>Headers/TraceAnalysisDebug.h</key>
 		<data>
 		aJXAdZUKd1tzIh0M07NrlbHbPDU=
 		</data>
+		<key>Headers/TraceAnalysisSDK.h</key>
+		<data>
+		hiZy9tYgqYU8wkIZZDY4JUe1Eig=
+		</data>
 		<key>Headers/TraceAnalysisVersion.h</key>
 		<data>
-		bu10cEZ8nA8t49YrgEsrcKuRg5A=
+		rYvwGdipbfMSJpFJcTPgH3b8uC8=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		fw/6Icb5HLNHAQawfXd0ronl/hk=
+		mLBLhIqeackqA8Id/CMz0z9cazk=
+		</data>
+		<key>Modules/module.modulemap</key>
+		<data>
+		nnYDs52+skms7bEhP+3Yrcyl1zQ=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -31,11 +39,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			olZMr5E8FylfbXhizmauGbnCDN4=
+			kB2FZV1ZWIZLOUXtc+Vz/I+RU4s=
 			</data>
 			<key>hash2</key>
 			<data>
-			0a6scZynTbismSq9Al9NyJtY9kekjaLNtez//iAVzpg=
+			sEpCktQK6gyktLA18sOxwlaE1znvdwO8Gj60nzoYQnw=
 			</data>
 		</dict>
 		<key>Headers/TraceAnalysisDebug.h</key>
@@ -49,15 +57,37 @@
 			nIszEyo9uoxQphwsrFDqcUDHuPzkPVe7Ym2DoPMQiqc=
 			</data>
 		</dict>
+		<key>Headers/TraceAnalysisSDK.h</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			hiZy9tYgqYU8wkIZZDY4JUe1Eig=
+			</data>
+			<key>hash2</key>
+			<data>
+			oR8YiKZ3iWm69dFQIMHGeU2IugU+GgeRlnebKDQ3gAQ=
+			</data>
+		</dict>
 		<key>Headers/TraceAnalysisVersion.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			bu10cEZ8nA8t49YrgEsrcKuRg5A=
+			rYvwGdipbfMSJpFJcTPgH3b8uC8=
 			</data>
 			<key>hash2</key>
 			<data>
-			SYry1/QGMVllWoQRtE6FO+EydqyqEvXQDiutVq2u8UM=
+			WVVB2804ARxPe9g+uHgPK9wJq7v/xqr4lAH0OU8wvpE=
+			</data>
+		</dict>
+		<key>Modules/module.modulemap</key>
+		<dict>
+			<key>hash</key>
+			<data>
+			nnYDs52+skms7bEhP+3Yrcyl1zQ=
+			</data>
+			<key>hash2</key>
+			<data>
+			B50Cwazv9HcajHEOqFZe7OZjCj06KOmmmfY3s6Wp9mE=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>

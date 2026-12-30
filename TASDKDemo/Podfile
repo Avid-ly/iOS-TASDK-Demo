@@ -10,10 +10,11 @@ use_modular_headers!
 def firebase_pods
   pod 'FirebaseAnalytics', '10.21.0'
   pod 'FirebaseMessaging', '10.21.0'
-  pod 'TASDK', '4.2.0.4'
+  pod 'TASDK', '5.0.1.0'
 end
 
 target 'TASDKDemo' do
+  pod 'AppsFlyerFramework'
   firebase_pods
 end
 
